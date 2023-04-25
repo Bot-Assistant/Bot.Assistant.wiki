@@ -1,6 +1,11 @@
 To keep a common shape for all cogs, it is best to organize the imports properly. We suggest you to take inspiration from this.
 
 # Imports
+* 𝗘𝗫𝗧𝗘𝗥𝗡𝗔𝗟 𝗜𝗠𝗣𝗢𝗥𝗧
+* 𝗕𝗢𝗧.𝗔𝗦𝗦𝗜𝗦𝗧𝗔𝗡𝗧 𝗜𝗠𝗣𝗢𝗥𝗧𝗦
+* 𝗕𝗢𝗧𝗔𝗦𝗦𝗜𝗦𝗧𝗔𝗡𝗧 𝗕𝗢𝗧
+* 𝗔𝗗𝗗𝗢𝗡
+
 ```py
 # 𝗔𝗨𝗧𝗛𝗢𝗥:
 
@@ -19,6 +24,9 @@ To keep a common shape for all cogs, it is best to organize the imports properly
 
 
 # Class
+* 𝗘𝗩𝗘𝗡𝗧𝗦
+* 𝗔𝗨𝗧𝗢𝗖𝗢𝗠𝗣𝗟𝗘𝗧𝗘
+* 𝗖𝗢𝗠𝗠𝗔𝗡𝗗𝗦
 ```py
 class Example(commands.Cog):
     
