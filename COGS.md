@@ -1,6 +1,6 @@
 To keep a common shape for all cogs, it is best to organize the imports properly. We suggest you to take inspiration from this.
 ```
-#Author: 
+# 𝗔𝗨𝗧𝗛𝗢𝗥:
 
 # 𝗘𝗫𝗧𝗘𝗥𝗡𝗔𝗟 𝗜𝗠𝗣𝗢𝗥𝗧
 # -
