@@ -52,6 +52,7 @@ class Example(commands.Cog):
         await commandRequirements.checkRequirements(ctx)
 
 
+
 def setup(bot):
     if debug: Logger.debug("Example")
     handlerDatabaseInit.databaseInit()
