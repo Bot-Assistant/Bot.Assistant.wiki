@@ -16,3 +16,18 @@ To keep a common shape for all cogs, it is best to organize the imports properly
 # 𝗔𝗗𝗗𝗢𝗡
 # -
 ```
+
+
+# Class
+```py
+class Example(commands.Cog):
+    
+    def __init__(self, bot):
+        self.bot = bot
+
+    # 𝗘𝗩𝗘𝗡𝗧𝗦
+    # Event on Ready
+    @commands.Cog.listener()
+    async def on_ready(self):
+        await eventOnReady.onReady()
+```
