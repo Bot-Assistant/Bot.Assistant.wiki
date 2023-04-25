@@ -2,10 +2,19 @@ To keep a common shape for all cogs, it is best to organize the imports properly
 
 # Imports
 * 𝗘𝗫𝗧𝗘𝗥𝗡𝗔𝗟 𝗜𝗠𝗣𝗢𝗥𝗧
-  * test
+    * -
 * 𝗕𝗢𝗧.𝗔𝗦𝗦𝗜𝗦𝗧𝗔𝗡𝗧 𝗜𝗠𝗣𝗢𝗥𝗧𝗦
+    * Handlers
+    * Services
+    * Settings
 * 𝗕𝗢𝗧𝗔𝗦𝗦𝗜𝗦𝗧𝗔𝗡𝗧 𝗕𝗢𝗧
 * 𝗔𝗗𝗗𝗢𝗡
+    * Init
+    * Commands
+    * Events
+    * Handlers
+    * Services
+    * Settings
 
 ```py
 # 𝗔𝗨𝗧𝗛𝗢𝗥:
