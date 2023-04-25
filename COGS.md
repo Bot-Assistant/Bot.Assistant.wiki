@@ -1,5 +1,5 @@
 To keep a common shape for all cogs, it is best to organize the imports properly. We suggest you to take inspiration from this.
-`
+```
 #Author: 
 
 # 𝗘𝗫𝗧𝗘𝗥𝗡𝗔𝗟 𝗜𝗠𝗣𝗢𝗥𝗧
@@ -13,4 +13,4 @@ To keep a common shape for all cogs, it is best to organize the imports properly
 
 # 𝗔𝗗𝗗𝗢𝗡
 # -
-`
+```
