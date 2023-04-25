@@ -44,7 +44,6 @@ class Example(commands.Cog):
     groupExample = discordCommands.SlashCommandGroup(init.cogName, "Example description")
     groupSub = groupLevelSystem.create_subgroup("subExample", "Exemple sub description")
 
-
     # Verify if the bot has the prerequisites permissions
     @groupExample .command(name="requirements", description="Check the prerequisites permissions of the addon.")
     async def cmdPermissions(self, ctx: commands.Context):
